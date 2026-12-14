@@ -108,8 +108,6 @@ A Concept is a project feature **understood** by a person. Concepts belong to hu
 
 Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You cannot understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep specialization in one or two specific fields.
 
-## Two failure modes in Concept design
-
 Broad technical knowledge also helps you understand constraints and dodge the two traps that sink AI-built projects.
 
 ### 1. Feature bloat (the manticore)
