@@ -66,9 +66,11 @@ Through building software with agents, we have come to value:
 
 > While there is value in the items on the right, we value the items on the left more.
 
-## Why the Concept Architect role exists
+## Vibe coders vs. Concept Architects
 
-Early AI-assisted development earned a bad reputation under the label "vibe coding": people with low technical skill bypassing the coding gate to ship apps that came out buggy, insecure, unpleasant to use, and hard to maintain, even when models did well on raw performance or resource usage.
+Vibe coders and Concept Architects are two sides of the same coin. Both rely on AI agents instead of writing every line by hand, which is why skeptics often lump them together. The difference is ownership.
+
+Vibe coding is irresponsible: bypassing the coding gate without engineering judgment, shipping whatever the model generates, and walking away from the consequences. Early on, that produced apps that were buggy, insecure, unpleasant to use, and hard to maintain, even when models did well on raw performance or resource usage. A Concept Architect takes the opposite stance and owns the software and systems end to end, from core design and constraints down to failure modes and production behavior.
 
 Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults.
 
