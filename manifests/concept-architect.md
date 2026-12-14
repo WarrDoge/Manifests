@@ -119,20 +119,22 @@ Agent autonomy has to shrink as the project grows:
 - On small projects, agents can make most decisions autonomously.
 - On large projects, almost every mid-to-large decision should go through the Architect. Handing a large project away to agents turns it into slop very quickly.
 
-The practical skill is risk triage: spotting which parts are risky and need deep review, and which low-risk parts you can safely leave to agents.
+The practical skill is risk management: the riskier a piece of functionality, the more human attention it needs. Low-risk parts can be left to agents, high-risk seams demand deep review, and the highest-risk core (critical security boundaries, subtle concurrency, or gnarly low-level paths) is where writing the code by hand still makes sense.
 
 Large systems also outgrow one person's head. Every project still needs a single lead, because history has never been kind to multiple kings in one place. Scaling cleanly comes down to delegation. A senior Concept Architect reads people and working styles, understands what each person excels at and prefers, and answers one concrete question before handing off a slice: "If I give this piece of software to this person, what will they do with it?"
 
-A mature Concept Architect manages three finite human resources:
+A real post-AI project should actively optimize for three finite human resources:
 
 ### Attention
-Human attention has become one of the most valuable resources in the 21st century. You cannot keep focus on ten things at once, and running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions.
+Human attention has become one of the most valuable resources in the 21st century. You cannot keep focus on ten things at once, and running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions. Encode recurring checks as automated guardrails (types, tests, linters, formal verification) so agents catch routine errors without burning human focus.
 
 ### Time
-Deadlines are always real, so you have to know when a delegated agent choice is good enough. Even though agents allow blazing-fast development, it is also important to take your time and slow down when you can.
+Deadlines are always real, so you have to juggle time deliberately: move fast where delegated choices are good enough, and slow down where the decision actually matters. Even though agents allow blazing-fast development, taking your time when you can still pays off.
 
 ### Mental capacity
-You cannot work ten hours straight without losing quality. Save your sharpest hours for high-risk interfaces, stack choices, and architectural reviews.
+You cannot work ten hours straight without losing quality. Make hard problems accessible with as little mental overhead as possible: choosing is far easier when real metrics, trade-offs, and test data are already on hand.
+
+Keeping Concepts alive across sessions also takes living Architecture Decision Records (ADRs). Whether you use `CLAUDE.md`, `AGENTS.md`, built-in agent memory, or RAG, pick what fits your setup. What matters is the loop: agents update these records during day-to-day work, architects periodically review and prune them, and the result stays a synthesis of both human and agent rather than one-sided dogma. And remember to break the rules when reality calls for it, even when those rules are your own.
 
 ## Growing into the role and the Whiteboard Defense
 
@@ -176,8 +178,8 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
 10. **Keep one lead, shrink agent autonomy with scale, and delegate well.**
     Small projects can delegate widely to agents. Large systems need one lead holding interfaces, execution, hardware, cost, algorithms, and how Concepts connect, delegating bounded slices to people whose strengths fit the work.
 
-11. **Triage verification around attention, time, and mental capacity.**
-    Verification now outweighs implementation. Review risky seams deeply and let agents handle low-risk work. Respect your limits: you cannot track ten threads at once, grind ten hours straight at full quality, or let fast agents trick you out of slowing down when you can.
+11. **Optimize verification around attention, time, and mental capacity.**
+    Verification now outweighs implementation. Turn recurring checks into automated guardrails, bring real metrics and test data to every hard decision, juggle speed against slowing down, and match human scrutiny to risk (up to writing critical code by hand when needed).
 
 12. **Pass the Whiteboard Defense and keep ownership human.**
     Agents write and refactor fast, but humans live with production bugs, security patches, resource limits, and users. Never ship customer-facing software whose design, risks, and trade-offs you cannot defend on a whiteboard.
