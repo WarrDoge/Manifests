@@ -174,7 +174,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
    Agents rarely push back hard against the wrong tool. Catch structural roadblocks early instead of watching an agent try to squeeze C-level performance out of Python or JavaScript when Rust or Go fits cleanly.
 
 10. **Keep one lead, shrink agent autonomy with scale, and delegate well.**
-    Small projects can delegate widely to agents. Large systems need one lead holding subsystem boundaries, hard constraints, and how Concepts connect, delegating bounded slices to people whose strengths fit the work.
+    Small projects can delegate widely to agents. Large systems need one lead holding the shape of the whole system in mind, delegating bounded slices to people whose strengths fit the work.
 
 11. **Optimize verification around attention, time, and mental capacity.**
     Verification now outweighs implementation. Turn recurring checks into automated guardrails, bring real metrics and test data to every hard decision, juggle speed against slowing down, and match human scrutiny to risk (up to writing critical code by hand when needed).
