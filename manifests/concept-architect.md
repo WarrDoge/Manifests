@@ -53,7 +53,7 @@ effort:
 
 # The Concept Architect Manifesto
 
-Writing code is no longer the main bottleneck in building software. Frontier AI models now produce working code, decent performance, and ordinary security by default.
+Writing code is no longer the main bottleneck in building software. Frontier AI models now produce working code, decent performance, and passing-grade security by default.
 
 What used to be called "vibe coding" is turning into a distinct IT role: the **Concept Architect**, someone who leads AI agents by designing the Concepts that agents then implement.
 
@@ -70,7 +70,7 @@ Through building software with agents, we have come to value:
 
 "Vibe coder" originally described people with low technical skill using AI to bypass the coding gate. Without engineering, architectural, and system-design judgment, their apps came out buggy, insecure, unpleasant to use, and hard to maintain, even when models did well on raw performance or resource usage.
 
-Frontier models closed much of that gap. Decent structure, reasonable security, and good performance became defaults.
+Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults.
 
 That also settled the question of boring software. Routine CRUD apps and standard internal glue no longer need humans writing them; agents design and build that tier on their own. Concept Architects do not compete with boring software. They exist for the projects worth caring about, the ones that actually stand out.
 
