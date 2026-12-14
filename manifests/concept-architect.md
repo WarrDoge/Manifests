@@ -110,9 +110,7 @@ Simple vibe coding hits a glass wall here. Recognizing Concepts in code or exist
 
 ## Scale, delegation, and three scarce resources
 
-On a large project, the Concept Architect has to track a huge amount of detail: how components communicate (interfaces), how they run, what hardware they use, what the system costs, which algorithms fit the work, and the trade-offs of the chosen tech stack.
-
-Cognitive load grows with project size. There are more Concepts to hold in mind, more rules for how they coexist in one project, and how they connect can become a Concept on its own.
+On a large project, complexity stops coming from any single Concept and starts coming from how Concepts collide with each other and with real constraints: subsystem boundaries, hardware limits, budgets, and tech-stack trade-offs. Cognitive load grows fast because how two Concepts connect often becomes a Concept on its own.
 
 Agent autonomy has to shrink as the project grows:
 
@@ -176,7 +174,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
    Agents rarely push back hard against the wrong tool. Catch structural roadblocks early instead of watching an agent try to squeeze C-level performance out of Python or JavaScript when Rust or Go fits cleanly.
 
 10. **Keep one lead, shrink agent autonomy with scale, and delegate well.**
-    Small projects can delegate widely to agents. Large systems need one lead holding interfaces, execution, hardware, cost, algorithms, and how Concepts connect, delegating bounded slices to people whose strengths fit the work.
+    Small projects can delegate widely to agents. Large systems need one lead holding subsystem boundaries, hard constraints, and how Concepts connect, delegating bounded slices to people whose strengths fit the work.
 
 11. **Optimize verification around attention, time, and mental capacity.**
     Verification now outweighs implementation. Turn recurring checks into automated guardrails, bring real metrics and test data to every hard decision, juggle speed against slowing down, and match human scrutiny to risk (up to writing critical code by hand when needed).
