@@ -76,7 +76,7 @@ With code cheap to write, the effort of a software project splits roughly like t
 
 | Phase | Share | What happens |
 | :--- | :--- | :--- |
-| Concept Design | ~60% | Sketching on a board, brainstorming, borrowing ideas across fields (as Picasso put it, every good artisan is a thief), and playing devil's advocate against your own idea with agents or teammates. |
+| Concept Design | ~60% | Sketching on a board, brainstorming, borrowing ideas across fields (as T. S. Eliot wrote, "Immature poets imitate; mature poets steal"), and playing devil's advocate against your own idea with agents or teammates. |
 | Maintenance | ~30% | Security patching, resource balancing, bug fixing, and keeping production systems healthy. |
 | Implementation | 10–15% | Turning concrete feature blueprints into working code. |
 
@@ -137,13 +137,13 @@ You cannot work ten hours straight without losing quality. Save your sharpest ho
    You cannot evaluate Concepts in domains you have never touched. Know the broader field at surface level and go deep in a few areas.
 
 6. **Do not build what already exists.**
-   Follow the [Ponytail](https://github.com/dietrichgebert/ponytail) mindset: KISS, YAGNI, and the simplest working surface. If a library, standard tool, or simpler design already solves the problem, use it.
+   Follow the [Ponytail](https://github.com/DietrichGebert/ponytail) mindset: KISS, YAGNI, and the simplest working surface. If a library, standard tool, or simpler design already solves the problem, use it.
 
 7. **Keep tools sharp, Unix-style.**
    Aim for a sharp tool that solves one or two problems well instead of a bloated app that is bad at ten thousand things.
 
 8. **Stop and rethink.**
-   Agents never sleep, eat, or question a bad direction on their own. As *Ghost in the Shell* puts it, stopping to reflect on what you are doing and what you did is a human act.
+   Agents never sleep, eat, or question a bad direction on their own. As Chief Aramaki puts it in *The Ghost in the Shell* (2026, Ep. 4), "Humans need to take time and reflect on their lives every once in a while, and being able to do that... is something only humans can do."
 
 9. **Steer agents away from stack misfits.**
    Agents rarely push back hard against the wrong tool. Catch structural roadblocks early instead of watching an agent try to squeeze C-level performance out of Python or JavaScript when Rust or Go fits cleanly.
@@ -170,9 +170,10 @@ Agents are stubborn and never need food or sleep. They rarely push back, or only
 ## References
 
 - [Manifesto for Agile Software Development](https://agilemanifesto.org/) (2001): the four-value, twelve-principle structure.
-- [HUMAN.md](https://human-md.ai) by Briana May: models follow the average; humans break rules on purpose, with a reason.
-- [Ponytail](https://github.com/dietrichgebert/ponytail) by Dietrich Gebert: KISS, YAGNI, and never reimplementing what already exists.
-- *Ghost in the Shell: Stand Alone Complex*: stopping to reflect on what we are doing as a human faculty.
+- [HUMAN.md](https://human-md.ai) by Briana (Mazzio) May: "Models are trained on the average... Our job is to know the rule cold, and then break it on purpose, in public, with a reason."
+- T. S. Eliot, *The Sacred Wood* (1920): "Immature poets imitate; mature poets steal" (the line later popularized as "Good artists copy, great artists steal" and often misattributed to Picasso).
+- [Ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert: KISS, YAGNI, and "the best code is the code never written."
+- *The Ghost in the Shell* (2026, Episode 4, "Robot Rondo"): Daisuke Aramaki on taking time to reflect as "something only humans can do."
 - The Unix philosophy and POSIX: sharp, composable tools like `grep`.
 
 ---
