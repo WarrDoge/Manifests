@@ -70,11 +70,9 @@ Through building software with agents, we have come to value:
 
 Vibe coders and Concept Architects are two sides of the same coin. Both rely on AI agents instead of writing every line by hand, which is why skeptics often lump them together. The difference is ownership.
 
-Vibe coding is irresponsible: bypassing the coding gate without engineering judgment, shipping whatever the model generates, and walking away from the consequences. Early on, that produced apps that were buggy, insecure, unpleasant to use, and hard to maintain, even when models did well on raw performance or resource usage. A Concept Architect takes the opposite stance and owns the software and systems end to end, from core design and constraints down to failure modes and production behavior.
+Vibe coding is irresponsible: bypassing the coding gate without engineering judgment, shipping whatever the model generates, and walking away from the consequences. Early on, that produced apps that were buggy, insecure, unpleasant to use, and hard to maintain, even when models did well on raw performance or resource usage. Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults. But better models cannot change human attitude. A Concept Architect takes the opposite stance and owns the software and systems end to end, from core design and constraints down to failure modes and production behavior.
 
-Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults.
-
-That also settled the question of boring software. Routine CRUD apps and standard internal glue no longer need humans writing them; agents design and build that tier on their own. Concept Architects do not compete with boring software. They exist for the projects worth caring about, the ones that actually stand out.
+Nevertheless, frontier models settled the question of boring software. Routine CRUD apps and standard internal glue no longer need humans writing them; agents design and build that tier on their own. Concept Architects do not compete with boring software. They exist for the projects worth caring about, the ones that actually stand out.
 
 As [HUMAN.md](https://human-md.ai) points out, models follow rules well because they are trained on the average, while humans are much better at knowing a rule cold and breaking it on the right occasion. Left to itself, an AI builds a generic app with no personality: the statistical average of how most people solve that prompt. Exceptional projects are not "most cases." Building something truly valuable means hitting the 0.1% with a specific perspective and flavor.
 
