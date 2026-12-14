@@ -9,7 +9,7 @@ date: "2026-12-14"
 updated: "2026-12-14"
 author: "Denys Dudko (@WarrDoge)"
 ogImage: "/images/og-default.png"
-description: "A manifesto on the Concept Architect role in post-AI engineering: concepts and judgment over code, breaking rules on purpose, verification and the Whiteboard Defense, single-lead delegation, and managing attention, time, and mental capacity."
+description: "A manifesto on the Concept Architect role in post-AI engineering: concepts and judgment over code, breaking rules on purpose, verification and the Whiteboard Defense, single-lead delegation, and managing attention, time, and mental stamina."
 tags:
   - Concept Architect
   - Post-AI Engineering
@@ -139,7 +139,7 @@ Human attention has become one of the most valuable resources in the 21st centur
 ### Time
 Deadlines are always real, so you have to juggle time deliberately: move fast where delegated choices are good enough, and slow down where the decision actually matters. Even though agents allow blazing-fast development, taking your time when you can still pays off.
 
-### Mental capacity
+### Mental stamina
 You cannot work ten hours straight without losing quality. Make hard problems accessible with as little mental overhead as possible: choosing is far easier when real metrics, trade-offs, and test data are already on hand.
 
 Keeping Concepts alive across sessions also takes living Architecture Decision Records (ADRs). Whether you use `CLAUDE.md`, `AGENTS.md`, built-in agent memory, or RAG, pick what fits your setup. What matters is the loop: agents update these records during day-to-day work, architects periodically review and prune them, and the result stays a synthesis of both human and agent rather than one-sided dogma. And remember to break the rules when reality calls for it, even when those rules are your own.
@@ -186,7 +186,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
 10. **Keep one lead, shrink agent autonomy with scale, and delegate well.**
     Small projects can delegate widely to agents. Large systems need one lead holding the shape of the whole system in mind, delegating bounded slices to people whose strengths fit the work.
 
-11. **Optimize verification around attention, time, and mental capacity.**
+11. **Optimize verification around attention, time, and mental stamina.**
     Verification now outweighs implementation. Turn recurring checks into automated guardrails, bring real metrics and test data to every hard decision, juggle speed against slowing down, and match human scrutiny to risk (up to writing critical code by hand when needed).
 
 12. **Pass the Whiteboard Defense and keep ownership human.**
