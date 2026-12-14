@@ -111,7 +111,7 @@ The practical skill is risk triage: spotting which parts are risky and need deep
 A mature Concept Architect manages three finite human resources:
 
 ### Attention
-You cannot keep focus on ten things at once. Running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions.
+Human attention has become one of the most valuable resources in the 21st century. You cannot keep focus on ten things at once, and running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions.
 
 ### Time
 Deadlines are always real, so you have to know when a delegated agent choice is good enough. Even though agents allow blazing-fast development, it is also important to take your time and slow down when you can.
