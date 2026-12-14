@@ -70,7 +70,7 @@ Through building software with agents, we have come to value:
 
 Vibe coders and Concept Architects are two sides of the same coin. Both rely on AI agents instead of writing every line by hand, which is why skeptics often lump them together. The difference is ownership.
 
-Vibe coding is irresponsible: bypassing the coding gate without engineering judgment, shipping whatever the model generates, and walking away from the consequences. Early on, that produced apps that were buggy, insecure, unpleasant to use, and hard to maintain. Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults. But better models cannot change human attitude. A Concept Architect takes the opposite stance and owns the software and systems end to end, from core design and constraints down to failure modes and production behavior.
+Vibe coding is irresponsible: bypassing the coding gate without engineering judgment, shipping whatever the model generates, and walking away from the consequences. Early on, that produced apps that were buggy, insecure, unpleasant to use, and hard to maintain. Frontier models closed much of that gap. Decent structure, acceptable security, and good performance became defaults. But better models can't change human attitude. A Concept Architect takes the opposite stance and owns the software and systems end to end, from core design and constraints down to failure modes and production behavior.
 
 Nevertheless, frontier models settled the question of boring software. Routine CRUD apps and standard internal glue no longer need humans writing them; agents design and build that tier on their own. Concept Architects do not compete with boring software. They exist for the projects worth caring about, the ones that actually stand out.
 
@@ -104,7 +104,7 @@ Take `grep`. Its value is not its C codebase, which was already rewritten in Rus
 
 A Concept is a project feature **understood** by a person. Concepts belong to humans, because humans live in the real world and bring perspective and judgment; their experience comes from the real-life good, bad, and ugly at the job. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
 
-Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You cannot understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep specialization in one or two specific fields.
+Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You can't understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep specialization in one or two specific fields.
 
 Broad technical knowledge also helps you understand constraints and dodge the two traps that sink AI-built projects.
 
@@ -130,13 +130,13 @@ Large systems also outgrow one person's head. Every project still needs a single
 A real post-AI project should actively optimize for three finite human resources:
 
 ### Attention
-Human attention has become one of the most valuable resources in the 21st century. You cannot keep focus on ten things at once, and running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions. Encode recurring checks as automated guardrails (types, tests, linters, formal verification) so agents catch routine errors without burning human focus.
+Human attention has become one of the most valuable resources in the 21st century. You can't keep focus on ten things at once, and running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions. Encode recurring checks as automated guardrails (types, tests, linters, formal verification) so agents catch routine errors without burning human focus.
 
 ### Time
 Deadlines are always real, so you have to juggle time deliberately: move fast where delegated choices are good enough, and slow down where the decision actually matters. Even though agents allow blazing-fast development, taking your time when you can still pays off.
 
 ### Mental stamina
-You cannot work ten hours straight without losing quality. Make hard problems accessible with as little mental overhead as possible: choosing is far easier when real metrics, trade-offs, and test data are already on hand.
+You can't work ten hours straight without losing quality. Make hard problems accessible with as little mental overhead as possible: choosing is far easier when real metrics, trade-offs, and test data are already on hand.
 
 Keeping Concepts alive across sessions also takes living Architecture Decision Records (ADRs). Whether you use `CLAUDE.md`, `AGENTS.md`, built-in agent memory, or RAG, pick what fits your setup. What matters is the loop: agents update these records during day-to-day work, architects periodically review and prune them, and the result stays a synthesis of both human and agent rather than one-sided dogma. And remember to break the rules when reality calls for it, even when those rules are your own.
 
@@ -165,7 +165,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
    Spend roughly half your effort designing, testing ideas with throwaway prototypes, and playing devil's advocate with agents and teammates. Reject bad past choices and celebrate negative-line-count PRs.
 
 5. **Build T-shaped technical judgment.**
-   Pick one or two domains to master deeply while staying literate across the rest of the stack. You cannot evaluate Concepts in fields you have never touched.
+   Pick one or two domains to master deeply while staying literate across the rest of the stack. You can't evaluate Concepts in fields you have never touched.
 
 6. **Do not build what already exists.**
    Apply KISS and YAGNI (packaged for coding agents in [Ponytail](https://github.com/DietrichGebert/ponytail)): prefer the simplest working surface, and if a library, standard tool, or simpler design already solves the problem, use it.
@@ -186,7 +186,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
     Verification now outweighs implementation. Turn recurring checks into automated guardrails, bring real metrics and test data to every hard decision, juggle speed against slowing down, and match human scrutiny to risk (up to writing critical code by hand when needed).
 
 12. **Pass the Whiteboard Defense and keep ownership human.**
-    Agents write and refactor fast, but humans live with production bugs, security patches, resource limits, and users. Never ship customer-facing software whose design, risks, and trade-offs you cannot defend on a whiteboard.
+    Agents write and refactor fast, but humans live with production bugs, security patches, resource limits, and users. Never ship customer-facing software whose design, risks, and trade-offs you can't defend on a whiteboard.
 
 ## References
 
