@@ -91,7 +91,7 @@ Take `grep`. Its value is not its C codebase, which was already rewritten in Rus
 1. Pipeline-first shell searching and filtering (`stdin` to match to `stdout`).
 2. Out-of-the-box availability on every Linux machine via POSIX.
 
-Concepts belong to humans, because humans live in the real world and bring perspective and taste. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
+Concepts belong to humans, because humans live in the real world and bring perspective and taste; their experience comes from the real-life good, bad, and ugly at the job. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
 
 Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You cannot understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep expertise in a few specific fields.
 
