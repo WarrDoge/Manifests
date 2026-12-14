@@ -3,13 +3,13 @@ number: 1
 title: "The Concept Architect Manifesto"
 shortTitle: "Concept Architect"
 slug: "concept-architect"
-subtitle: "Leading AI agents through taste, constraints, and ideas that outlive code."
+subtitle: "Leading AI agents through judgment, constraints, and ideas that outlive code."
 version: "1.0"
 date: "2026-12-14"
 updated: "2026-12-14"
 author: "Denys Dudko (@WarrDoge)"
 ogImage: "/images/og-default.png"
-description: "A manifesto on the Concept Architect role in post-AI engineering: concepts over code, breaking rules on purpose, T-shaped technical judgment, scaling autonomy with complexity, and managing attention, time, and mental capacity."
+description: "A manifesto on the Concept Architect role in post-AI engineering: concepts and judgment over code, breaking rules on purpose, verification and the Whiteboard Defense, single-lead delegation, and managing attention, time, and mental capacity."
 tags:
   - Concept Architect
   - Post-AI Engineering
@@ -21,12 +21,13 @@ keywords:
   - post-AI software engineering
   - vibe coding
   - concepts vs features
+  - Whiteboard Defense
   - cognitive load software architecture
   - human-md
   - ponytail yagni
   - WarrDoge manifests
 values:
-  - left: "Concepts and taste"
+  - left: "Concepts and judgment"
     right: "features and code"
   - left: "Breaking rules on purpose"
     right: "statistical averages"
@@ -37,14 +38,17 @@ values:
 valuesClosing: "While there is value in the items on the right, we value the items on the left more."
 effort:
   - label: "Concept Design"
-    share: 60
-    display: "~60%"
+    share: 50
+    display: "~50%"
+  - label: "Verification"
+    share: 25
+    display: "~25%"
   - label: "Maintenance"
-    share: 30
-    display: "~30%"
+    share: 15
+    display: "~15%"
   - label: "Implementation"
     share: 10
-    display: "10–15%"
+    display: "~10%"
 ---
 
 # The Concept Architect Manifesto
@@ -55,7 +59,7 @@ What used to be called "vibe coding" is turning into a distinct IT role: the **C
 
 Through building software with agents, we have come to value:
 
-- **Concepts and taste** over **features and code**
+- **Concepts and judgment** over **features and code**
 - **Breaking rules on purpose** over **statistical averages**
 - **Sharp tools for clear problems** over **feature sprawl**
 - **Stopping to rethink** over **sleepless execution**
@@ -68,19 +72,28 @@ Through building software with agents, we have come to value:
 
 Frontier models closed much of that gap. Decent structure, reasonable security, and good performance became defaults.
 
-That exposed the real limit. As [HUMAN.md](https://human-md.ai) points out, models follow rules well because they are trained on the average, while humans are much better at knowing a rule cold and breaking it on the right occasion. Left to itself, an AI builds a generic app with no personality: the statistical average of how most people solve that prompt. Exceptional projects are not "most cases." Building something truly valuable means hitting the 0.1% with a specific perspective and flavor.
+That also settled the question of boring software. Routine CRUD apps and standard internal glue no longer need humans writing them; agents design and build that tier on their own. Concept Architects do not compete with boring software. They exist for the projects worth caring about, the ones that actually stand out.
+
+As [HUMAN.md](https://human-md.ai) points out, models follow rules well because they are trained on the average, while humans are much better at knowing a rule cold and breaking it on the right occasion. Left to itself, an AI builds a generic app with no personality: the statistical average of how most people solve that prompt. Exceptional projects are not "most cases." Building something truly valuable means hitting the 0.1% with a specific perspective and flavor.
+
+Many companies will still call this person a Staff Engineer or Software Architect because those titles already exist. The daily craft, though, has shifted. A traditional Staff Engineer is expected to be an expert hand-coder who can pass any LeetCode interview. A Concept Architect almost never writes code by hand and may even forget the syntax of specific languages. The workflow is pointing an agent at a codebase, pulling out its core Concepts, judging their value, and steering agents from there.
+
+It mirrors how sysadmins and systems engineers became DevOps engineers. On the surface both handle infrastructure, yet DevOps brought its own tooling and principles like cloud and infrastructure as code. DevOps was an evolution of sysadmin work. Concept Architect is the same kind of evolution for senior engineering.
 
 ## Where the work goes
 
-With code cheap to write, the effort of a software project splits roughly like this:
+Based on my own past projects (a personal estimate, not an industry statistic), the effort of a post-AI software project breaks down roughly like this:
 
 | Phase | Share | What happens |
 | :--- | :--- | :--- |
-| Concept Design | ~60% | Sketching on a board, brainstorming, borrowing ideas across fields (as T. S. Eliot wrote, "Immature poets imitate; mature poets steal"), and playing devil's advocate against your own idea with agents or teammates. |
-| Maintenance | ~30% | Security patching, resource balancing, bug fixing, and keeping production systems healthy. |
-| Implementation | 10–15% | Turning concrete feature blueprints into working code. |
+| Concept Design | ~50% | Sketching on a board, brainstorming, borrowing ideas across fields (as T. S. Eliot wrote, "Immature poets imitate; mature poets steal"), building throwaway prototypes, and playing devil's advocate against your own idea with agents or teammates. |
+| Verification | ~25% | Testing, evals, security checks, formal proofs, deep review of risky seams, and making sure you can defend the system on a whiteboard. |
+| Maintenance | ~15% | Security patching, resource balancing, bug fixing, and evolving live software over time. |
+| Implementation | ~10% | Turning concrete feature blueprints into working code. |
 
 Code is no longer the limit. You can point an agent at an existing project, raid it for the core idea, and rewrite it in a language that fits your constraints.
+
+None of these phases run in a straight line. A real project lifecycle never finishes, even after release; Robert L. Glass noted that maintenance typically consumes 40 to 80 percent of traditional software costs, and Titus Winters called software engineering "programming integrated over time." Concept Architecture is constant back-and-forth between the board, cheap prototypes, and live production: re-evaluating assumptions, learning from reality, rejecting past decisions, and deleting old code. Some of the best pull requests have a negative line count, in the spirit of Bill Atkinson's `-2000` lines on the Apple Lisa and Edsger W. Dijkstra's reminder to count lines of code as "lines spent" rather than "lines produced."
 
 ## Concepts are for humans, features are for AI
 
@@ -91,11 +104,11 @@ Take `grep`. Its value is not its C codebase, which was already rewritten in Rus
 1. Pipeline-first shell searching and filtering (`stdin` to match to `stdout`).
 2. Out-of-the-box availability on every Linux machine via POSIX.
 
-Concepts belong to humans, because humans live in the real world and bring perspective and taste; their experience comes from the real-life good, bad, and ugly at the job. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
+Concepts belong to humans, because humans live in the real world and bring perspective and judgment; their experience comes from the real-life good, bad, and ugly at the job. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
 
-Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You cannot understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep expertise in a few specific fields.
+Simple vibe coding hits a glass wall here. Recognizing Concepts in code or existing projects requires technical experience. You cannot understand why `grep` matters on a Linux box if you have never used Linux. The broader your experience, the better you get at evaluating Concepts. A good Concept Architect is broadly T-shaped: familiar with most of the stack at least at surface level, with deep specialization in one or two specific fields.
 
-## Scale, cognitive load, and three scarce resources
+## Scale, delegation, and three scarce resources
 
 On a large project, the Concept Architect has to track a huge amount of detail: how components communicate (interfaces), how they run, what hardware they use, what the system costs, which algorithms fit the work, and the trade-offs of the chosen tech stack.
 
@@ -108,6 +121,8 @@ Agent autonomy has to shrink as the project grows:
 
 The practical skill is risk triage: spotting which parts are risky and need deep review, and which low-risk parts you can safely leave to agents.
 
+Large systems also outgrow one person's head. Every project still needs a single lead, because history has never been kind to multiple kings in one place. Scaling cleanly comes down to delegation. A senior Concept Architect reads people and working styles, understands what each person excels at and prefers, and answers one concrete question before handing off a slice: "If I give this piece of software to this person, what will they do with it?"
+
 A mature Concept Architect manages three finite human resources:
 
 ### Attention
@@ -119,22 +134,32 @@ Deadlines are always real, so you have to know when a delegated agent choice is 
 ### Mental capacity
 You cannot work ten hours straight without losing quality. Save your sharpest hours for high-risk interfaces, stack choices, and architectural reviews.
 
+## Growing into the role and the Whiteboard Defense
+
+If agents handle boilerplate and routine code, how do juniors build real judgment?
+
+Start by finding one specific domain ("your thing": low-level programming, web, databases, infrastructure) and going deep on everything inside it. Learn what works and what breaks. Even without writing every line by hand, you see which prompts make agents stumble and which ones hold up. Stay curious, read, ask, argue, and use AI as a learning tool. Agents put demos and prototypes at arm's length, so sometimes the fastest lesson is building something yourself instead of accepting "never do this" at face value. Every now and then you find that an old rule stopped working specifically because you broke it and saw what happened.
+
+Mitchell Hashimoto's **Whiteboard Defense** sets the bar for shipping. For throwaway prototypes and quick demos, move as fast as you like. For production, customer-facing software, you do not need to remember every AI-written line, but you must be able to walk up to a whiteboard and clearly explain how the system works, what its risks are, and which trade-offs you accepted.
+
+Real room for juniors and mid-level engineers remains on both ends of the scale. Large systems need multiple owners taking bounded pieces under a lead, so one architect does not become a bottleneck or rubber-stamp garbage. Small, agent-driven projects still need a human owner to take responsibility and turn vague non-technical requirements into a clear definition of what problem the software actually solves.
+
 ## Twelve principles
 
 1. **Aim for the 0.1%, not the average.**
-   Agents default to the median solution for a prompt. Supply the point of view and specific flavor that make a tool worth using.
+   Agents already own boring software and default to the median solution for a prompt. Supply the point of view and specific flavor that make a tool worth using.
 
 2. **Know the rules cold, then break them on purpose.**
    Machines follow conventions faithfully. Humans decide when breaking a rule makes the product better, and why ([HUMAN.md](https://human-md.ai)).
 
 3. **Steal Concepts, rewrite features.**
-   Good artisans borrow ideas across fields. Extract the Concept that makes another tool work and reimplement it cleanly for your own stack.
+   Borrow ideas across fields. Extract the Concept that makes another tool work and reimplement it cleanly for your own stack.
 
-4. **Spend ~60% of the work at the board.**
-   Sketch ideas before prompting. Use agents and teammates as devil's advocates to poke holes in your Concept before writing code.
+4. **Iterate at the board, and delete what fails.**
+   Spend roughly half your effort designing, testing ideas with throwaway prototypes, and playing devil's advocate with agents and teammates. Reject bad past choices and celebrate negative-line-count PRs.
 
 5. **Build T-shaped technical judgment.**
-   You cannot evaluate Concepts in domains you have never touched. Know the broader field at surface level and go deep in a few areas.
+   Pick one or two domains to master deeply while staying literate across the rest of the stack. You cannot evaluate Concepts in fields you have never touched.
 
 6. **Do not build what already exists.**
    Follow the [Ponytail](https://github.com/DietrichGebert/ponytail) mindset: KISS, YAGNI, and the simplest working surface. If a library, standard tool, or simpler design already solves the problem, use it.
@@ -148,14 +173,14 @@ You cannot work ten hours straight without losing quality. Save your sharpest ho
 9. **Steer agents away from stack misfits.**
    Agents rarely push back hard against the wrong tool. Catch structural roadblocks early instead of watching an agent try to squeeze C-level performance out of Python or JavaScript when Rust or Go fits cleanly.
 
-10. **Shrink agent autonomy as scale grows.**
-    Small projects can delegate widely. On large systems, route mid-to-large choices (interfaces, execution, hardware, cost, algorithms, and how Concepts connect) through the Architect, or the codebase turns into slop fast.
+10. **Keep one lead, shrink agent autonomy with scale, and delegate well.**
+    Small projects can delegate widely to agents. Large systems need one lead holding interfaces, execution, hardware, cost, algorithms, and how Concepts connect, delegating bounded slices to people whose strengths fit the work.
 
-11. **Triage risk around attention, time, and mental capacity.**
-    Review risky seams deeply and let agents handle low-risk work. Respect your own limits: you cannot track ten threads at once, ignore deadlines, or grind ten hours straight at full quality.
+11. **Triage verification around attention, time, and mental capacity.**
+    Verification now outweighs implementation. Review risky seams deeply and let agents handle low-risk work. Respect your limits: you cannot track ten threads at once, grind ten hours straight at full quality, or let fast agents trick you out of slowing down when you can.
 
-12. **Keep ownership human.**
-    Agents write and refactor fast, but humans live with production bugs, security patches, resource limits, and users.
+12. **Pass the Whiteboard Defense and keep ownership human.**
+    Agents write and refactor fast, but humans live with production bugs, security patches, resource limits, and users. Never ship customer-facing software whose design, risks, and trade-offs you cannot defend on a whiteboard.
 
 ## Two failure modes in Concept design
 
@@ -174,6 +199,9 @@ Agents are stubborn and never need food or sleep. They rarely push back, or only
 - T. S. Eliot, *The Sacred Wood* (1920): "Immature poets imitate; mature poets steal" (the line later popularized as "Good artists copy, great artists steal" and often misattributed to Picasso).
 - [Ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert: KISS, YAGNI, and "the best code is the code never written."
 - *The Ghost in the Shell* (2026, Episode 4, "Robot Rondo"): Daisuke Aramaki on taking time to reflect as "something only humans can do."
+- Mitchell Hashimoto: the **Whiteboard Defense**, being able to explain the design, risks, and trade-offs of any customer-facing system you ship even when agents wrote the code.
+- Robert L. Glass, *Facts and Fallacies of Software Engineering* (2003, Fact #41) and Titus Winters et al., *Software Engineering at Google* (2020): maintenance consuming 40–80% of traditional software costs, and software engineering as "programming integrated over time."
+- Bill Atkinson (`-2000` lines of code on Apple Lisa, 1982) and Edsger W. Dijkstra (EWD 1036, 1988): counting lines of code as "lines spent," not "lines produced."
 - The Unix philosophy and POSIX: sharp, composable tools like `grep`.
 
 ---
