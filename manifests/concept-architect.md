@@ -101,7 +101,7 @@ A Concept is the underlying idea that gives a tool its value. A Feature is a spe
 
 Take `grep`. Its value is not its C codebase, which was already rewritten in Rust in `rg`. Its value is two Concepts:
 
-1. Pipeline-first shell searching and filtering (`stdin` to match to `stdout`).
+1. Flexible pipeline-first shell searching and filtering.
 2. Out-of-the-box availability on every Linux machine via POSIX.
 
 Concepts belong to humans, because humans live in the real world and bring perspective and judgment; their experience comes from the real-life good, bad, and ugly at the job. Features belong to AI: they are blueprints an agent can implement in any given tech stack.
