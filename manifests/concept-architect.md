@@ -114,7 +114,7 @@ A mature Concept Architect manages three finite human resources:
 You cannot keep focus on ten things at once. Running too many parallel agent threads spreads your judgment thin until you start rubber-stamping bad decisions.
 
 ### Time
-Deadlines are always real. Knowing when a delegated agent choice is good enough, and when to spend an hour designing before anyone writes code, is what keeps a project shipping.
+Deadlines are always real, so you have to know when a delegated agent choice is good enough. Even though agents allow blazing-fast development, it is also important to take your time and slow down when you can.
 
 ### Mental capacity
 You cannot work ten hours straight without losing quality. Save your sharpest hours for high-risk interfaces, stack choices, and architectural reviews.
