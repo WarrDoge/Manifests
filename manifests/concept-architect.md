@@ -78,7 +78,7 @@ That also settled the question of boring software. Routine CRUD apps and standar
 
 As [HUMAN.md](https://human-md.ai) points out, models follow rules well because they are trained on the average, while humans are much better at knowing a rule cold and breaking it on the right occasion. Left to itself, an AI builds a generic app with no personality: the statistical average of how most people solve that prompt. Exceptional projects are not "most cases." Building something truly valuable means hitting the 0.1% with a specific perspective and flavor.
 
-The shift mirrors how sysadmins and systems engineers became DevOps engineers. On the surface both handle infrastructure, yet DevOps brought its own tooling and principles like cloud and infrastructure as code. DevOps was an evolution of sysadmin work. Concept Architect is the same kind of evolution for senior engineering.
+The shift mirrors how sysadmins and systems engineers became DevOps engineers. On the surface both handle infrastructure, yet DevOps brought its own tooling and principles like CI/CD and infrastructure as code. DevOps was an evolution of sysadmin work. Concept Architect is the same kind of evolution for senior engineering.
 
 ## Where the work goes
 
