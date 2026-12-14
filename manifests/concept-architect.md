@@ -170,7 +170,7 @@ Real room for juniors and mid-level engineers remains on both ends of the scale.
    Aim for a sharp tool that solves one or two problems well instead of a bloated app that is bad at ten thousand things.
 
 8. **Stop and rethink.**
-   Agents never sleep, eat, or question a bad direction on their own. As Chief Aramaki puts it in *The Ghost in the Shell* (2026, Ep. 4), "Humans need to take time and reflect on their lives every once in a while, and being able to do that... is something only humans can do."
+   Agents never sleep, eat, or question a bad direction on their own. Stopping to reflect on what you are doing and what you built is a human responsibility.
 
 9. **Steer agents away from stack misfits.**
    Agents rarely push back hard against the wrong tool. Catch structural roadblocks early instead of watching an agent try to squeeze C-level performance out of Python or JavaScript when Rust or Go fits cleanly.
@@ -200,7 +200,6 @@ Agents are stubborn and never need food or sleep. They rarely push back, or only
 - [HUMAN.md](https://human-md.ai) by Briana (Mazzio) May: "Models are trained on the average... Our job is to know the rule cold, and then break it on purpose, in public, with a reason."
 - T. S. Eliot, *The Sacred Wood* (1920): "Immature poets imitate; mature poets steal" (the line later popularized as "Good artists copy, great artists steal" and often misattributed to Picasso).
 - [Ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert: KISS, YAGNI, and "the best code is the code never written."
-- *The Ghost in the Shell* (2026, Episode 4, "Robot Rondo"): Daisuke Aramaki on taking time to reflect as "something only humans can do."
 - Mitchell Hashimoto: the **Whiteboard Defense**, being able to explain the design, risks, and trade-offs of any customer-facing system you ship even when agents wrote the code.
 - Robert L. Glass, *Facts and Fallacies of Software Engineering* (2003, Fact #41) and Titus Winters et al., *Software Engineering at Google* (2020): maintenance consuming 40–80% of traditional software costs, and software engineering as "programming integrated over time."
 - Bill Atkinson (`-2000` lines of code on Apple Lisa, 1982) and Edsger W. Dijkstra (EWD 1036, 1988): counting lines of code as "lines spent," not "lines produced."
