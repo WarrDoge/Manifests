@@ -1,6 +1,6 @@
 # WarrDoge Manifests
 
-Short, opinionated position papers and engineering credos by [Denys Dudko (@WarrDoge)](https://github.com/WarrDoge), published live at **[warrdoge.dev/manifests/](https://warrdoge.dev/manifests/)**.
+Short engineering manifestos by [Denys Dudko (@WarrDoge)](https://github.com/WarrDoge), published at [warrdoge.dev/manifests/](https://warrdoge.dev/manifests/).
 
 ## Index
 
@@ -10,4 +10,4 @@ Short, opinionated position papers and engineering credos by [Denys Dudko (@Warr
 
 ## Format
 
-Each manifesto lives in `manifests/<slug>.md` with YAML frontmatter (`number`, `title`, `shortTitle`, `slug`, `subtitle`, `version`, `date`, `updated`, `description`, `tags`, `keywords`, `values`, `effort`) followed by self-contained Markdown. The [Blog](https://github.com/WarrDoge/Blog) build syncs this directory automatically and publishes each document under `https://warrdoge.dev/manifests/<slug>/`.
+Each manifesto is a Markdown file in `manifests/<slug>.md` with YAML frontmatter (`number`, `title`, `shortTitle`, `slug`, `subtitle`, `version`, `date`, `updated`, `description`, `tags`, `keywords`, `values`, `effort`). The [Blog](https://github.com/WarrDoge/Blog) build syncs this directory and publishes each file at `https://warrdoge.dev/manifests/<slug>/`.
